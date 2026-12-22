@@ -1,0 +1,6 @@
+{
+  "name": "Skylight Weather",
+  "description": "A clean 7-day weather dashboard powered by wttr.in with saved native location, multi-location Home/Office/Workspace presets, light and dark themes, hourly charts, and daily lifestyle advisories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
