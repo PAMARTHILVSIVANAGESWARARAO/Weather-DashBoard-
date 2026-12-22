@@ -4,6 +4,7 @@ A responsive **7-day Weather & Daily Conditions Dashboard** powered by **`wttr.i
 
 Built with practical everyday decision-making in mind—answering not only *what* the weather is, but whether today is good for **drying clothes outdoors, planting/gardening, outdoor play, road travel, morning walks, home ventilation, washing a car, or stargazing**.
 
+<a href="https://weather-dashboard-pp61.onrender.com/"><img src="./ThumbNail.png"></a>
 ---
 
 ## Features
